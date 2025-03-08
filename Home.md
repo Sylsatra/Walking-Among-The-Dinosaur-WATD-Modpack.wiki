@@ -91,22 +91,68 @@ Different creatures **spawn at different rates** based on biome and size:
 - **Brachiosaurus:** **0.2% spawn rate** (Jungle, groups of 1-6).  
 
 ---
+🎣 Fishing System & Reel-In Mechanics
+Fishing now brings up real creatures instead of just fish! Depending on where you cast your line, you might pull up ancient aquatic creatures instead of just normal fish.
 
-## **🎣 Fishing System & Loot**
+📍 Biome-Based Fishing Loot
+Each biome has different creatures that can be reeled in! Some are common, while others are extremely rare.
 
-Fishing **now depends on the biome** you're in! Each biome **offers unique loot**.
+🌿 River Biomes
+Biomes: Minecraft Rivers, Warm Rivers
+Creatures & Items That Can Be Reeled In:
 
-### **🌿 River Biomes**
-- **Common Loot:** Jungle, Oak, Spruce, Dark Oak Branches.  
-- **Rare Loot:** Tiktaalik Meat, Alligator Gar Meat.  
+🌿 Jungle, Oak, Spruce, Dark Oak, Acacia, Birch Branches (10% each)
+🐊 Henodus (8%)
+🦎 Tiktaalik (29%)
+🐟 Alligator Gar (3%)
+📌 Watch out! Some of these ancient creatures might not be friendly once reeled in!
 
-### **🪸 Warm & Lukewarm Oceans**
-- **Common Loot:** Walliserops, Coelacanth, Coral Blocks.  
-- **Rare Loot:** Mosasaurus Meat, Dead Coral.  
+🪸 Warm & Lukewarm Oceans
+Biomes: Warm Ocean, Lukewarm Ocean
+Creatures & Items That Can Be Reeled In:
 
-### **🌊 Cold & Deep Oceans**
-- **Common Loot:** Fossil Shale, Frozen Meat.  
-- **Rare Loot:** **Megalodon Meat (1%)**, **Mosasaurus Bone (8%)**.  
+🦐 Walliserops (11%)
+🦈 Aquilolamna (10%)
+🦑 Coelacanth (10%)
+🦕 Ichthyosaurus (7%)
+🐊 Plesiosaurus (5%)
+🦈 Mosasaurus (1%) (extremely rare!)
+🪸 Coral Blocks & Fans (Various Coral Types, 2% each)
+⚰️ Dead Coral Blocks & Fans (2% each)
+📌 Mosasaurus is a rare but dangerous reel-in!
+
+🌊 Cold & Deep Oceans
+Biomes: Cold Ocean, Deep Ocean, Deep Cold Ocean, Deep Frozen Ocean
+Creatures & Items That Can Be Reeled In:
+
+🦴 Fossil Shale (5%)
+❄️ Frozen Meat (8%) (This is actual meat, not a live creature!)
+🦈 Megalodon Bone (9%)
+🦖 Mosasaurus Bone (8%)
+🦀 Megalograptus (15%)
+🐚 Nautilus (34%)
+🐟 Sturgeon (20%)
+🦈 Megalodon (1%) (one of the rarest and deadliest reel-ins!)
+📌 Frozen Meat is the only real meat in this category! Everything else is a living, wriggling creature.
+
+⚠️ Reel-In Danger Levels!
+Not every creature is safe to pull up! Some will stay passive, but others might immediately attack when they land on dry land.
+
+🟢 Safe Creatures: Walliserops, Coelacanth, Nautilus.
+🟡 Neutral But Can Fight Back: Tiktaalik, Henodus, Alligator Gar.
+🔴 Hostile & Extremely Dangerous: Mosasaurus, Megalodon, Spinosaurus.
+Mosasaurus and Megalodon can kill unprepared players in seconds! Be careful where you cast your line!
+
+🛠 Special Fishing Loot
+Aside from ancient creatures, certain biomes can give unique items.
+
+🌿 Tree Branches from Forests & Plains (Oak, Birch, Spruce, Acacia).
+🪵 Sticks from Deserts & Badlands (since no fish can be found).
+🐚 Nautilus Shells from Beaches & Coastal Areas.
+💀 Dodo Ribcage Fossil from Stony Shores.
+🌟 Conclusion
+Fishing in WATD is not just about fish anymore! 🦖
+Be prepared to pull up real prehistoric creatures that may or may not be friendly. Choose your fishing spot wisely! 🎣🔥
 
 ---
 
